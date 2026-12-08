@@ -1,0 +1,6 @@
+{
+  "name": "KlangStock - ระบบจัดการสต็อกและคลังสินค้า",
+  "description": "ระบบจัดการสต็อกและคลังสินค้าแบบ Real-time พร้อมสแกน Barcode/QR Code บันทึกรับเข้า-เบิกจ่าย และเชื่อมต่อ Supabase",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
